@@ -1,4 +1,4 @@
-The `mog::FenwickTree<S>` class maintains an array of elements, and supports calculating the sum of the elements in a prefix in $O(\log(N))$, as well as adding to the value at a specific index in $O(\log(N))$. `S` is assumed to be a monoid.
+The `mog::FenwickTree<S>` class maintains an array of elements, and supports calculating the sum of the elements in a prefix in $O(\log(N))$, as well as adding to the value at a specific index in $O(\log(N))$. `S` is assumed to be a [monoid](https://github.com/mdco-ld/cpp-kit/wiki/Concepts#monoid).
 
 # Methods
 
