@@ -1,1 +1,1 @@
-[Home](https://github.com/mdco-ld/cpp-kit/wiki)
+[Fenwick Tree](https://mdco-ld/cpp-kit/wiki)
