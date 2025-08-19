@@ -38,7 +38,7 @@ S sum(int l, int r)
 
 Calculates the sum of the elements in the range $[l, r)$.
 
-**Requires `S` to be a group**.
+**Requires `S` to be a [group](https://github.com/mdco-ld/cpp-kit/wiki/Concepts#group)**.
 
 ### Time Complexity
 $O(\log(N))$.
