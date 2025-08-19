@@ -2,24 +2,24 @@ The `mog::SegmentTree<S>` class maintains an array of the elements in the monoid
 
 # Methods
 
-# `set`
+## `set`
 ```cpp
 void set(int i, S value)
 ```
-## Description
+### Description
 
 Changes the value at position `i` to `value`.
 
-## Time Complexity
+### Time Complexity
 $O(\log(N))$
 
-# `sum`
+## `sum`
 ```cpp
 S sum(int l, int r)
 ```
-## Description
+### Description
 
 Calculates the sum of the values in the range $[l, r)$.
 
-## Time Complexity
+### Time Complexity
 $O(\log(N))$
