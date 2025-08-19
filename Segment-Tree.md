@@ -17,9 +17,9 @@ $O(\log(N))$
 ```cpp
 S sum(int l, int r)
 ```
-# Description
+## Description
 
 Calculates the sum of the values in the range $[l, r)$.
 
-# Time Complexity
+## Time Complexity
 $O(\log(N))$
